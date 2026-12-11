@@ -227,13 +227,8 @@ export default function Home() {
           <p className="eyebrow">MEET THE DESIGNER</p>
           <h2>Hi, I’m Gabriel.</h2>
           <p>
-            I’m 16 years old, and I’m building Jean Supply as the first step toward
-            my dream career in fashion. I’m inspired by everyday uniforms, timeless
-            denim, bold details, and clothes that help people feel confident.
-          </p>
-          <p>
-            This shop is my creative world in progress—made with curiosity,
-            ambition, and a belief that good style should feel honest and personal.
+            I’m 16, and I want to pursue my dream in fashion. Jean Supply is a place
+            for me to share that dream through clothes and ideas I’m excited about.
           </p>
         </div>
         <div className="about-monogram" aria-label="Gabriel monogram">
